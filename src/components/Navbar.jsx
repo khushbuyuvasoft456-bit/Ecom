@@ -18,7 +18,7 @@ const Navbar = () => {
               Nexus<span className="text-brand-600">Mart</span>
             </span>
           </Link>
-
+          <h1>Khushbu</h1>
           <nav className="flex items-center gap-6">
             <Link to="/contact" className="text-gray-600 hover:text-brand-600 font-medium transition">
               Contact
